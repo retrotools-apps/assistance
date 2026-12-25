@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Assistance et contact · Aestus · RetroTools</title>
+  <title>Assistance et confidentialité · Aestus · RetroTools</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23062d3e'/%3E%3Ccircle cx='28' cy='11' r='5' fill='%23ffcc6b'/%3E%3Cpath d='M3 20Q11 13 20 20T37 20M3 27Q11 20 20 27T37 27' fill='none' stroke='%2377dedb' stroke-width='3'/%3E%3C/svg%3E">
   <style>
     :root { color-scheme: light; font: 106%/1.5 -apple-system, system-ui, sans-serif; color: #092b3b; background: #fff9ec; }
@@ -25,6 +25,11 @@
     summary::after { content: ""; flex: none; width: .5rem; height: .5rem; margin: 0 .3rem .2rem 0; transform: rotate(45deg); border: solid #005e6b; border-width: 0 2px 2px 0; }
     details[open] summary::after { transform: rotate(225deg); margin-bottom: -.2rem; }
     details p { padding-bottom: 1.1rem; }
+    #confidentialite { scroll-margin-top: 1rem; margin-top: 1.5rem; border: 0; border-radius: 1.1rem; background: #e0eff2; padding-inline: 1.1rem; }
+    #confidentialite summary { font-size: 1.18rem; }
+    #confidentialite h2 { font-size: 1.06rem; margin: .35rem 0; }
+    #confidentialite:target { outline: 2px solid #005e6b; }
+    #politique { display: inline-block; margin-top: .75rem; font-size: .95rem; }
     footer { margin-top: 1.5rem; font-size: .95rem; }
   </style>
 </head>
@@ -40,6 +45,7 @@
 </header>
 <main>
   <h1>Assistance Aestus</h1>
+  <a id="politique" href="#confidentialite">Politique de confidentialité</a>
   <section id="contact" aria-label="Contact">
     <p>Une question sur Aestus ?</p>
     <a href="mailto:retrotools@orange.fr?subject=Aestus%20-%20Assistance">retrotools@orange.fr</a>
@@ -66,7 +72,35 @@
     <summary>De quand date le contrôle de l’eau ?</summary>
     <p>Touchez « Qualité » pour consulter le site de mesure et la date du prélèvement publié. Ce résultat ne décrit pas l’eau en temps réel. Respectez les interdictions et la signalisation sur place.</p>
   </details>
+  <details id="confidentialite" open>
+    <summary>Politique de confidentialité d’Aestus</summary>
+    <p>Cette politique concerne Aestus et ses widgets. L’application fonctionne sans compte. Elle ne demande pas votre position GPS et n’intègre ni publicité ni outil de suivi. Elle ne transmet à RetroTools ni vos favoris ni votre historique de recherche.</p>
+    <h2>Sur votre appareil</h2>
+    <p>Les marées sont calculées sur l’appareil. Aestus y conserve vos favoris, la plage sélectionnée, les dates de mise à jour et les données en cache de l’app et des widgets. Chaque widget garde sa propre plage.</p>
+    <p>Pour retirer une plage, ouvrez le menu de la plage puis « Gérer les favoris ». Les données en cache sont actualisées au fil des consultations. Pour effacer les données locales de l’app, supprimez Aestus de l’appareil.</p>
+    <h2>Recherche et cartes</h2>
+    <p>La recherche consulte le catalogue local. Dès deux caractères, le texte saisi dans l’app peut aussi être envoyé à Plans d’Apple pour compléter les résultats. Les cartes utilisent ce même service.</p>
+    <h2>Conditions de plage</h2>
+    <p>Aestus et ses widgets interrogent Apple Weather et Copernicus Marine à partir du lieu choisi. Les données de baignade proviennent des services publics français. Ces requêtes concernent la plage consultée, sans localisation automatique de l’appareil.</p>
+    <p>Les services contactés peuvent recevoir l’adresse IP de la connexion et les informations techniques nécessaires à la réponse. Les liens externes ouvrent des sites régis par leurs propres politiques de confidentialité.</p>
+    <h2>Consultation de cette page</h2>
+    <p>GitHub Pages héberge cette page et enregistre l’adresse IP des visiteurs pour la sécurité de son service. Vous pouvez consulter la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">politique de confidentialité de GitHub</a>.</p>
+    <h2>Vos échanges avec l’assistance</h2>
+    <p>Si vous contactez l’assistance, RetroTools reçoit votre adresse électronique, le contenu de votre message et les pièces jointes éventuelles pour traiter votre demande.</p>
+    <p>Pour toute question sur vos données ou pour demander la suppression de vos échanges avec l’assistance, écrivez à <a href="mailto:retrotools@orange.fr?subject=Aestus%20-%20Confidentialit%C3%A9">retrotools@orange.fr</a>.</p>
+  </details>
   <footer><a href="#contact">Contacter RetroTools</a></footer>
 </main>
+<script>
+  const policy = document.getElementById('confidentialite');
+  policy.open = location.hash === '#confidentialite';
+  document.getElementById('politique').addEventListener('click', () => { policy.open = true; });
+  window.addEventListener('hashchange', () => {
+    if (location.hash === '#confidentialite') {
+      policy.open = true;
+      policy.scrollIntoView();
+    }
+  });
+</script>
 </body>
 </html>
