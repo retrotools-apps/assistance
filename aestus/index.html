@@ -31,6 +31,9 @@
     #confidentialite:target { outline: 2px solid #005e6b; }
     #politique { display: inline-block; margin-top: .75rem; font-size: .95rem; }
     footer { margin-top: 1.5rem; font-size: .95rem; }
+    nav { display:flex; flex-wrap:wrap; gap:.3rem 1rem; margin-bottom:1.4rem; font-size:.9rem; }
+    nav a { padding:.3rem 0; }
+    nav a[aria-current] { color:#092b3b; text-decoration:none; }
   </style>
 </head>
 <body>
@@ -44,6 +47,15 @@
   </div>
 </header>
 <main>
+  <nav aria-label="Languages">
+    <a lang="fr" hreflang="fr" href="?lang=fr">Français</a>
+    <a lang="en" hreflang="en" href="?lang=en">English</a>
+    <a lang="de" hreflang="de" href="?lang=de">Deutsch</a>
+    <a lang="nl" hreflang="nl" href="?lang=nl">Nederlands</a>
+    <a lang="es" hreflang="es" href="?lang=es">Español</a>
+    <a lang="it" hreflang="it" href="?lang=it">Italiano</a>
+  </nav>
+  <div id="content">
   <h1>Assistance Aestus</h1>
   <a id="politique" href="#confidentialite">Politique de confidentialité</a>
   <section id="contact" aria-label="Contact">
@@ -90,8 +102,265 @@
     <p>Pour toute question sur vos données ou pour demander la suppression de vos échanges avec l’assistance, écrivez à <a href="mailto:retrotools@orange.fr?subject=Aestus%20-%20Confidentialit%C3%A9">retrotools@orange.fr</a>.</p>
   </details>
   <footer><a href="#contact">Contacter RetroTools</a></footer>
+  </div>
 </main>
+<template id="en">
+  <h1>Aestus support</h1>
+  <a id="politique" href="#confidentialite">Privacy policy</a>
+  <section id="contact" aria-label="Contact">
+    <p>Have a question about Aestus?</p>
+    <a href="mailto:retrotools@orange.fr?subject=Aestus%20-%20Support">retrotools@orange.fr</a>
+    <p>To report a problem, include the beach, date and time, and your Aestus and iOS versions.</p>
+  </section>
+  <h2>Frequently asked questions</h2>
+  <details>
+    <summary>How do I find my beach?</summary>
+    <p>Tap the beach name, then “Add a beach”. Search by beach or town. Once added, the beach appears in the same menu.</p>
+  </details>
+  <details>
+    <summary>When will the wind be lightest?</summary>
+    <p>Choose a day, tap “Wind”, then “Min”. The marker shows the time. Drag it to compare conditions before and after. Tap “Now” to return to the current time.</p>
+  </details>
+  <details>
+    <summary>Why is a chart missing?</summary>
+    <p>Tide times work offline. Updating beach conditions requires a connection. Pull down to refresh. Aestus shows extremes only when forecasts cover the entire day.</p>
+  </details>
+  <details>
+    <summary>How do I change the widget’s beach?</summary>
+    <p>Touch and hold the widget, choose “Edit Widget”, then “Beach”. Each widget remembers its own selection.</p>
+  </details>
+  <details>
+    <summary>When was the water tested?</summary>
+    <p>Tap “Quality” for the sampling site and date of the published result. It does not show real-time conditions. Follow local signs and bathing bans.</p>
+  </details>
+  <details id="confidentialite" open>
+    <summary>Aestus privacy policy</summary>
+    <p>This policy covers Aestus and its widgets. Aestus works without an account. It does not request your GPS location or include ads or tracking tools. The publisher does not receive your favourites or search history.</p>
+    <h2>On your device</h2>
+    <p>Tides are calculated on your device. Aestus stores your favourites, the selected beach, update dates and cached data for the app and widgets there. Each widget keeps its own beach.</p>
+    <p>To remove a beach, open the beach menu and choose Manage favourites. Cached data is refreshed as you use the app. To erase local app data, delete Aestus from your device.</p>
+    <h2>Search and maps</h2>
+    <p>Search uses the local catalogue. Once you enter two characters, your query may also be sent to Apple Maps for additional results. Maps use the same service.</p>
+    <h2>Beach conditions</h2>
+    <p>For beach conditions, Aestus and its widgets query Apple Weather and Copernicus Marine using the selected location. Bathing water data comes from French public services. Requests concern the selected beach without automatically locating your device.</p>
+    <p>Services may receive your IP address and the technical information needed to respond. External links open sites with their own privacy policies.</p>
+    <h2>Visiting this page</h2>
+    <p>GitHub Pages hosts this page and logs visitors’ IP addresses to protect the service. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+    <h2>Contacting support</h2>
+    <p>When you contact support, RetroTools receives your email address, your message and any attachments to handle your request.</p>
+    <p>For questions about your data or to request deletion of support correspondence, email <a href="mailto:retrotools@orange.fr?subject=Aestus%20-%20Privacy">retrotools@orange.fr</a>.</p>
+  </details>
+  <footer><a href="#contact">Contact RetroTools</a></footer>
+</template>
+<template id="de">
+  <h1>Aestus-Support</h1>
+  <a id="politique" href="#confidentialite">Datenschutzerklärung</a>
+  <section id="contact" aria-label="Kontakt">
+    <p>Fragen zu Aestus?</p>
+    <a href="mailto:retrotools@orange.fr?subject=Aestus%20-%20Support">retrotools@orange.fr</a>
+    <p>Bitte gib bei einer Fehlermeldung Strand, Datum und Uhrzeit sowie deine Aestus- und iOS-Version an.</p>
+  </section>
+  <h2>Häufige Fragen</h2>
+  <details>
+    <summary>Wie finde ich meinen Strand?</summary>
+    <p>Tippe auf den Strandnamen und dann auf „Strand hinzufügen“. Suche nach Strand oder Ort. Der hinzugefügte Strand erscheint im selben Menü.</p>
+  </details>
+  <details>
+    <summary>Wann ist der Wind am schwächsten?</summary>
+    <p>Wähle den Tag, tippe auf „Wind“ und dann auf „Min“. Die Markierung zeigt die Uhrzeit. Verschiebe sie zum Vergleich. „Jetzt“ bringt dich zur aktuellen Uhrzeit zurück.</p>
+  </details>
+  <details>
+    <summary>Warum fehlt eine Kurve?</summary>
+    <p>Gezeiten sind offline verfügbar. Für aktuelle Stranddaten ist eine Verbindung nötig. Ziehe zum Aktualisieren nach unten. Aestus zeigt Extremwerte nur bei einer vollständigen Tagesvorhersage an.</p>
+  </details>
+  <details>
+    <summary>Wie ändere ich den Strand im Widget?</summary>
+    <p>Halte das Widget gedrückt, wähle „Widget bearbeiten“ und dann „Strand“. Jedes Widget speichert seine eigene Auswahl.</p>
+  </details>
+  <details>
+    <summary>Wann wurde das Wasser untersucht?</summary>
+    <p>Tippe auf „Qualität“, um Messstelle und Datum der veröffentlichten Probe zu sehen. Der Befund gilt nicht in Echtzeit. Beachte örtliche Schilder und Badeverbote.</p>
+  </details>
+  <details id="confidentialite" open>
+    <summary>Datenschutzerklärung für Aestus</summary>
+    <p>Diese Erklärung gilt für Aestus und seine Widgets. Aestus funktioniert ohne Konto. Die App fragt deinen GPS-Standort nicht ab und enthält weder Werbung noch Tracking. Der Anbieter erhält weder deine Favoriten noch deinen Suchverlauf.</p>
+    <h2>Auf deinem Gerät</h2>
+    <p>Die Gezeiten werden auf deinem Gerät berechnet. Dort speichert Aestus Favoriten, den gewählten Strand, Aktualisierungsdaten und zwischengespeicherte Daten der App und Widgets. Jedes Widget behält seinen eigenen Strand.</p>
+    <p>Öffne zum Entfernen eines Strandes das Strandmenü und wähle „Favoriten verwalten“. Der Zwischenspeicher wird bei der Nutzung aktualisiert. Lösche Aestus vom Gerät, um lokale App-Daten zu entfernen.</p>
+    <h2>Suche und Karten</h2>
+    <p>Die Suche nutzt den lokalen Katalog. Ab zwei Zeichen kann deine Eingabe für zusätzliche Ergebnisse auch an Apple Karten gesendet werden. Die Kartenansicht nutzt denselben Dienst.</p>
+    <h2>Strandbedingungen</h2>
+    <p>Für die Strandbedingungen rufen Aestus und seine Widgets Apple Weather und Copernicus Marine für den gewählten Ort ab. Die Badegewässerdaten stammen von französischen Behörden. Die Anfragen betreffen den Strand, ohne dein Gerät automatisch zu orten.</p>
+    <p>Die Dienste können deine IP-Adresse und die für die Antwort nötigen technischen Daten erhalten. Für verlinkte Websites gelten deren eigene Datenschutzbestimmungen.</p>
+    <h2>Besuch dieser Seite</h2>
+    <p>GitHub Pages hostet diese Seite und speichert die IP-Adressen der Besucher zur Sicherheit des Dienstes. Weitere Informationen in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+    <h2>Kontakt mit dem Support</h2>
+    <p>Wenn du den Support kontaktierst, erhält RetroTools deine E-Mail-Adresse, deine Nachricht und etwaige Anhänge zur Bearbeitung deiner Anfrage.</p>
+    <p>Bei Fragen zu deinen Daten oder zur Löschung deiner Support-Korrespondenz schreibe an <a href="mailto:retrotools@orange.fr?subject=Aestus%20-%20Privacy">retrotools@orange.fr</a>.</p>
+  </details>
+  <footer><a href="#contact">RetroTools kontaktieren</a></footer>
+</template>
+<template id="nl">
+  <h1>Aestus-support</h1>
+  <a id="politique" href="#confidentialite">Privacybeleid</a>
+  <section id="contact" aria-label="Contact">
+    <p>Een vraag over Aestus?</p>
+    <a href="mailto:retrotools@orange.fr?subject=Aestus%20-%20Support">retrotools@orange.fr</a>
+    <p>Vermeld bij een probleem het strand, de datum en het tijdstip en de versies van Aestus en iOS.</p>
+  </section>
+  <h2>Veelgestelde vragen</h2>
+  <details>
+    <summary>Hoe vind ik mijn strand?</summary>
+    <p>Tik op de strandnaam en dan op ‘Strand toevoegen’. Zoek op strand of plaats. Het toegevoegde strand verschijnt in hetzelfde menu.</p>
+  </details>
+  <details>
+    <summary>Wanneer waait het het minst?</summary>
+    <p>Kies de dag en tik op ‘Wind’ en dan op ‘Min’. De stip geeft het tijdstip aan. Versleep hem om de omstandigheden ervoor en erna te vergelijken. Met ‘Nu’ ga je terug naar de huidige tijd.</p>
+  </details>
+  <details>
+    <summary>Waarom ontbreekt een grafiek?</summary>
+    <p>Getijden zijn offline beschikbaar. Voor nieuwe strandgegevens is een verbinding nodig. Trek omlaag om te vernieuwen. Aestus toont uitersten alleen bij een verwachting voor de hele dag.</p>
+  </details>
+  <details>
+    <summary>Hoe wijzig ik het strand in de widget?</summary>
+    <p>Houd de widget ingedrukt, kies ‘Wijzig widget’ en dan ‘Strand’. Elke widget onthoudt zijn eigen keuze.</p>
+  </details>
+  <details>
+    <summary>Wanneer is het water getest?</summary>
+    <p>Tik op ‘Kwaliteit’ voor de meetlocatie en datum van het gepubliceerde monster. Het resultaat is geen actuele meting. Volg de borden en zwemverboden ter plaatse.</p>
+  </details>
+  <details id="confidentialite" open>
+    <summary>Privacybeleid van Aestus</summary>
+    <p>Dit beleid geldt voor Aestus en de bijbehorende widgets. Aestus werkt zonder account. De app vraagt niet om je gps-locatie en bevat geen reclame of tracking. De uitgever ontvangt je favorieten en zoekgeschiedenis niet.</p>
+    <h2>Op je apparaat</h2>
+    <p>De getijden worden op je apparaat berekend. Aestus bewaart daar je favorieten, het gekozen strand, de bijwerkdatums en de cachegegevens van de app en widgets. Elke widget onthoudt zijn eigen strand.</p>
+    <p>Open het strandmenu en kies ‘Favorieten beheren’ om een strand te verwijderen. De cache wordt tijdens het gebruik bijgewerkt. Verwijder Aestus van je apparaat om de lokale appgegevens te wissen.</p>
+    <h2>Zoeken en kaarten</h2>
+    <p>De zoekfunctie gebruikt de lokale catalogus. Vanaf twee tekens kan je invoer ook naar Apple Kaarten worden gestuurd voor extra resultaten. De kaarten gebruiken dezelfde dienst.</p>
+    <h2>Strandweer</h2>
+    <p>Voor de strandgegevens raadplegen Aestus en de widgets Apple Weather en Copernicus Marine voor de gekozen plek. De zwemwatergegevens komen van Franse overheidsdiensten. De aanvragen gaan over het gekozen strand zonder automatische locatiebepaling van je apparaat.</p>
+    <p>Diensten kunnen je IP-adres en de technische gegevens voor de beantwoording ontvangen. Externe links openen websites met een eigen privacybeleid.</p>
+    <h2>Bezoek aan deze pagina</h2>
+    <p>GitHub Pages host deze pagina en registreert IP-adressen van bezoekers om de dienst te beveiligen. Lees het <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacybeleid van GitHub</a>.</p>
+    <h2>Contact met support</h2>
+    <p>Als je contact opneemt met support, ontvangt RetroTools je e-mailadres, je bericht en eventuele bijlagen om je vraag te beantwoorden.</p>
+    <p>Voor vragen over je gegevens of om te verzoeken je correspondentie met support te verwijderen, mail je naar <a href="mailto:retrotools@orange.fr?subject=Aestus%20-%20Privacy">retrotools@orange.fr</a>.</p>
+  </details>
+  <footer><a href="#contact">Contact opnemen met RetroTools</a></footer>
+</template>
+<template id="es">
+  <h1>Soporte de Aestus</h1>
+  <a id="politique" href="#confidentialite">Política de privacidad</a>
+  <section id="contact" aria-label="Contacto">
+    <p>¿Tienes alguna pregunta sobre Aestus?</p>
+    <a href="mailto:retrotools@orange.fr?subject=Aestus%20-%20Support">retrotools@orange.fr</a>
+    <p>Si detectas un problema, indica la playa, la fecha, la hora y las versiones de Aestus y de iOS.</p>
+  </section>
+  <h2>Preguntas frecuentes</h2>
+  <details>
+    <summary>¿Cómo encuentro mi playa?</summary>
+    <p>Toca el nombre de la playa y luego «Añadir una playa». Busca por playa o municipio. Una vez añadida, aparecerá en ese mismo menú.</p>
+  </details>
+  <details>
+    <summary>¿Cuándo habrá menos viento?</summary>
+    <p>Elige el día, toca «Viento» y luego «Mín». El punto indica la hora. Arrástralo para comparar las condiciones antes y después. «Ahora» vuelve a la hora actual.</p>
+  </details>
+  <details>
+    <summary>¿Por qué falta una curva?</summary>
+    <p>Las mareas están disponibles sin conexión. Para actualizar el estado de la playa necesitas conexión. Desliza hacia abajo para actualizar. Aestus solo muestra extremos si la previsión cubre todo el día.</p>
+  </details>
+  <details>
+    <summary>¿Cómo cambio la playa del widget?</summary>
+    <p>Mantén pulsado el widget, elige «Editar widget» y después «Playa». Cada widget guarda su propia selección.</p>
+  </details>
+  <details>
+    <summary>¿Cuándo se analizó el agua?</summary>
+    <p>Toca «Calidad» para ver el punto y la fecha de la muestra publicada. El resultado no refleja el estado del agua en tiempo real. Respeta las prohibiciones y señales locales.</p>
+  </details>
+  <details id="confidentialite" open>
+    <summary>Política de privacidad de Aestus</summary>
+    <p>Esta política se aplica a Aestus y sus widgets. Aestus funciona sin cuenta. No solicita tu ubicación GPS ni incluye publicidad o herramientas de seguimiento. El editor no recibe tus favoritos ni tu historial de búsqueda.</p>
+    <h2>En tu dispositivo</h2>
+    <p>Las mareas se calculan en tu dispositivo. Aestus guarda allí tus favoritos, la playa seleccionada, las fechas de actualización y la caché de la app y los widgets. Cada widget conserva su propia playa.</p>
+    <p>Para eliminar una playa, abre el menú de playas y elige «Gestionar favoritos». La caché se actualiza al consultar la app. Para borrar los datos locales, elimina Aestus del dispositivo.</p>
+    <h2>Búsqueda y mapas</h2>
+    <p>La búsqueda consulta el catálogo local. A partir de dos caracteres, el texto puede enviarse también a Mapas de Apple para ampliar los resultados. Los mapas usan el mismo servicio.</p>
+    <h2>Estado de la playa</h2>
+    <p>Para el estado de la playa, Aestus y sus widgets consultan Apple Weather y Copernicus Marine con el lugar elegido. Los datos de baño proceden de servicios públicos franceses. Las consultas se refieren a la playa sin localizar automáticamente tu dispositivo.</p>
+    <p>Los servicios pueden recibir tu dirección IP y los datos técnicos necesarios para responder. Los enlaces externos abren sitios con sus propias políticas de privacidad.</p>
+    <h2>Visitas a esta página</h2>
+    <p>GitHub Pages aloja esta página y registra las direcciones IP de los visitantes para proteger su servicio. Consulta la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">política de privacidad de GitHub</a>.</p>
+    <h2>Contacto con soporte</h2>
+    <p>Al contactar con soporte, RetroTools recibe tu dirección de correo, el mensaje y los posibles archivos adjuntos para atender tu solicitud.</p>
+    <p>Para consultas sobre tus datos o para solicitar la eliminación de tus mensajes con soporte, escribe a <a href="mailto:retrotools@orange.fr?subject=Aestus%20-%20Privacy">retrotools@orange.fr</a>.</p>
+  </details>
+  <footer><a href="#contact">Contactar con RetroTools</a></footer>
+</template>
+<template id="it">
+  <h1>Assistenza Aestus</h1>
+  <a id="politique" href="#confidentialite">Informativa sulla privacy</a>
+  <section id="contact" aria-label="Contatti">
+    <p>Hai una domanda su Aestus?</p>
+    <a href="mailto:retrotools@orange.fr?subject=Aestus%20-%20Support">retrotools@orange.fr</a>
+    <p>Per segnalare un problema indica spiaggia, data, ora e versioni di Aestus e iOS.</p>
+  </section>
+  <h2>Domande frequenti</h2>
+  <details>
+    <summary>Come trovo la mia spiaggia?</summary>
+    <p>Tocca il nome della spiaggia e poi “Aggiungi una spiaggia”. Cerca per spiaggia o comune. Una volta aggiunta, la troverai nello stesso menu.</p>
+  </details>
+  <details>
+    <summary>Quando sarà più debole il vento?</summary>
+    <p>Scegli il giorno, tocca “Vento” e poi “Min”. Il punto indica l’ora. Trascinalo per confrontare le condizioni prima e dopo. “Adesso” ripristina l’ora attuale.</p>
+  </details>
+  <details>
+    <summary>Perché manca una curva?</summary>
+    <p>Gli orari delle maree sono disponibili offline. Per aggiornare le condizioni in spiaggia serve una connessione. Trascina verso il basso per aggiornare. Aestus mostra gli estremi solo se le previsioni coprono tutto il giorno.</p>
+  </details>
+  <details>
+    <summary>Come cambio la spiaggia del widget?</summary>
+    <p>Tieni premuto il widget, scegli “Modifica widget” e poi “Spiaggia”. Ogni widget conserva la propria selezione.</p>
+  </details>
+  <details>
+    <summary>Quando è stata analizzata l’acqua?</summary>
+    <p>Tocca “Qualità” per vedere il sito e la data del campione pubblicato. Il risultato non descrive l’acqua in tempo reale. Rispetta divieti e segnaletica sul posto.</p>
+  </details>
+  <details id="confidentialite" open>
+    <summary>Informativa sulla privacy di Aestus</summary>
+    <p>Questa informativa riguarda Aestus e i suoi widget. Aestus funziona senza account. Non richiede la posizione GPS e non include pubblicità o strumenti di tracciamento. L’editore non riceve i preferiti né la cronologia delle ricerche.</p>
+    <h2>Sul dispositivo</h2>
+    <p>Le maree sono calcolate sul dispositivo. Aestus vi salva i preferiti, la spiaggia scelta, le date di aggiornamento e la cache dell’app e dei widget. Ogni widget conserva la propria spiaggia.</p>
+    <p>Per rimuovere una spiaggia, apri il menu della spiaggia e scegli “Gestisci preferiti”. La cache si aggiorna durante l’uso. Per cancellare i dati locali dell’app, elimina Aestus dal dispositivo.</p>
+    <h2>Ricerca e mappe</h2>
+    <p>La ricerca consulta il catalogo locale. Da due caratteri in poi il testo può essere inviato anche a Mappe di Apple per integrare i risultati. Le mappe usano lo stesso servizio.</p>
+    <h2>Condizioni in spiaggia</h2>
+    <p>Per le condizioni in spiaggia, Aestus e i widget consultano Apple Weather e Copernicus Marine in base al luogo scelto. I dati di balneazione provengono dai servizi pubblici francesi. Le richieste riguardano la spiaggia senza localizzare automaticamente il dispositivo.</p>
+    <p>I servizi possono ricevere l’indirizzo IP e i dati tecnici necessari per rispondere. I link esterni aprono siti soggetti alle rispettive informative sulla privacy.</p>
+    <h2>Visite a questa pagina</h2>
+    <p>GitHub Pages ospita questa pagina e registra gli indirizzi IP dei visitatori per la sicurezza del servizio. Consulta la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">politica sulla privacy di GitHub</a>.</p>
+    <h2>Contatti con l’assistenza</h2>
+    <p>Se contatti l’assistenza, RetroTools riceve il tuo indirizzo email, il messaggio e gli eventuali allegati per gestire la richiesta.</p>
+    <p>Per domande sui tuoi dati o per chiedere la cancellazione dei messaggi con l’assistenza, scrivi a <a href="mailto:retrotools@orange.fr?subject=Aestus%20-%20Privacy">retrotools@orange.fr</a>.</p>
+  </details>
+  <footer><a href="#contact">Contatta RetroTools</a></footer>
+</template>
 <script>
+  const requested = new URLSearchParams(location.search).get('lang');
+  const links = Array.from(document.querySelectorAll('nav a'));
+  const supported = links.map(link => link.lang);
+  const preferred = navigator.languages.map(tag => tag.split('-')[0]);
+  const language = supported.includes(requested) ? requested : preferred.find(tag => supported.includes(tag)) || 'fr';
+  if (language !== 'fr') {
+    document.getElementById('content').replaceChildren(document.getElementById(language).content.cloneNode(true));
+    document.documentElement.lang = language;
+    document.title = document.querySelector('h1').textContent + ' · RetroTools';
+  }
+  links.find(link => link.lang === language).setAttribute('aria-current', 'page');
+  function keepSection() {
+    for (const link of links) link.hash = location.hash;
+  }
+  keepSection();
+  window.addEventListener('hashchange', keepSection);
   const policy = document.getElementById('confidentialite');
   policy.open = location.hash === '#confidentialite';
   document.getElementById('politique').addEventListener('click', () => { policy.open = true; });
